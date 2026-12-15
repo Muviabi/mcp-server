@@ -1,9 +1,9 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.muviabi/muvia",
-  "description": "Company and industrial data for AI assistants: datasets, SQL, dashboards, alarms, with approvals.",
+  "description": "Company and industrial data for AI assistants: datasets, SQL, dashboards, events, alarms, approvals.",
   "title": "Muvia BI",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "websiteUrl": "https://muviabi.com/en/agents/connect",
   "repository": {
     "url": "https://github.com/Muviabi/mcp-server",

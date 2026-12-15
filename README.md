@@ -47,8 +47,8 @@ More detail, with screenshots, in the guide:
 
 | Permission | Scope | What it allows |
 | --- | --- | --- |
-| Read | `muvia.read` | Projects, signals, alarms, flows, analyses, dashboards and documents. |
-| Write proposals | `muvia.write` | Dashboards, analyses, notes, flow runs, functions and project changes, as proposals. |
+| Read | `muvia.read` | Projects, signals, events and counters, alarms, flows, analyses, dashboards and documents. |
+| Write proposals | `muvia.write` | Dashboards, analyses, event types, notes, flow runs, functions and project changes, as proposals. |
 | SQL reads | `muvia.sql` | Read-only SQL on a project's Data Lake. |
 | Nodes and tags | `muvia.nodes` | Declare tags and edit a node's configuration (Muvia Industrial). Always unticked at first. |
 | Data sources | `muvia.sources` | Connect and edit sources and loads. Always unticked at first. |
@@ -65,6 +65,7 @@ as destructive or not, so your assistant can ask before it writes.
 - *"Create a dashboard with the daily trend of that signal and a table of the last alarms."*
   The assistant answers with a link to approve the proposal in Muvia.
 - *"Which flows failed this week, and why?"*
+- *"Which stops did line 1 have yesterday, how long did each last, and which have no note yet?"*
 
 ## Manage and revoke
 
